@@ -1,5 +1,8 @@
 {
   "account": "5CFdz4qELou37mKNRZ74D3vqAzSfkfLwPeErYdiU4z5H7LXx",
   "endpoint": "https://flop3.cantsleep.trade",
-  "source": "submitted"
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/187"
+  ]
 }
